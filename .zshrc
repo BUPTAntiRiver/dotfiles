@@ -135,5 +135,6 @@ export NVM_DIR="$HOME/.nvm"
 eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv bash)"
 
 export PATH="$HOME/.local/bin:$PATH"
+export PATH="/opt/zotero:$PATH"
 
 . "$HOME/.cargo/env"
